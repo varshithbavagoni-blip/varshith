@@ -1,0 +1,109 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #001d48; /* IPL Dark Blue */
+    padding: 1rem 5%;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-size: 1.5rem; font-weight: bold; }
+.logo span { color: #efb920; } /* Gold accent */
+
+.nav-links { list-style: none; display: flex; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=1000') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 { font-size: 3rem; margin-bottom: 10px; }
+.btn {
+    background: #efb920;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Sections */
+.section { padding: 50px 10%; }
+.section-title { text-align: center; margin-bottom: 30px; font-size: 2rem; }
+.bg-light { background: #f4f4f4; }
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.team-card {
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.team-card:hover { transform: translateY(-10px); }
+
+/* Specific Team Colors */
+.csk { background: #fdb913; color: #005ca9; }
+.mi { background: #004ba0; }
+.rcb { background: #2b2a29; border-bottom: 5px solid #d11a2a; }
+.kkr { background: #3a225d; }
+.gt { background: #0b2135; }
+.rr { background: #ea1a85; }
+
+/* Table */
+.points-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.points-table th, .points-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.points-table th { background: #001d48; color: white; }
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
